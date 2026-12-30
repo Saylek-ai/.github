@@ -1,10 +1,12 @@
 # Saylek
 
-Use the AI models you already run from your other devices, and share them with people you choose.
+Use your local AI models from another device, or share them with people you choose.
+
+**[Try Python, Node.js or curl](https://github.com/Saylek-ai/saylek-examples)** · [Switch models without changing your code](https://github.com/Saylek-ai/saylek-examples#switch-models-without-changing-your-code)
 
 - **Use your models from elsewhere.** Connect once, then use your models in a browser or in compatible apps. Works with runtimes including Ollama, LM Studio, llama.cpp and vLLM.
 - **Share with people you choose.** Send an invitation. They use your models in their browser or their own app, with nothing from Saylek to install. You open no port and give no login.
-- **Stay in control.** Choose which models you offer and when. When requests are waiting, yours come first. Pause or end someone's access at any time.
+- **Stay in control.** Choose which models you offer and when. Pause or end someone's access at any time.
 
 ## Start here
 
